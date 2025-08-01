@@ -25,7 +25,7 @@ def cli():
 @cli.command()
 @click.option('--input', '-i', 'input_path', required=True, type=click.Path(exists=True, path_type=Path))
 @click.option('--output', '-o', 'output_path', required=True, type=click.Path(path_type=Path))
-@click.option('--model-type', type=click.Choice(['vader', 'distilbert', 'textblob']), default='vader', 
+@click.option('--model-type', type=click.Choice(['vader', 'distilbert']), default='vader', 
               help='Model type: vader (VADER) or distilbert (DistilBERT)')
 @click.option('--batch-size', type=int, default=1000, help='Batch size for processing')
 @click.option('--chunk-size', type=int, default=10000, help='Chunk size for reading large files')

@@ -6,15 +6,11 @@ import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any, Dict, Iterator, List
-from dotenv import load_dotenv
-import pandas as pd
 import os
 from inference_pipeline.metrics import metrics_collector
 from inference_pipeline.models import ModelFactory
 
 logger = logging.getLogger(__name__)
-load_dotenv()
-BATCH_SIZE = int(os.getenv("BATCH_SIZE", 100))
 class SentimentPipeline:
     """Pipeline for processing large datasets."""
     
@@ -27,7 +23,7 @@ class SentimentPipeline:
         """Initialize pipeline."""
         
         self.model_type = model_type
-        self.batch_size = BATCH_SIZE
+        self.batch_size = batch_size
         self.chunk_size = chunk_size
         self.max_workers = max_workers
         self.memory_threshold = memory_threshold
