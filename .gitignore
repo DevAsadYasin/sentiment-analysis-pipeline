@@ -1,0 +1,121 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+logs/
+*.log
+
+# Model files (large binary files)
+models/*.joblib
+models/*.pkl
+models/*.pt
+models/*.pth
+*.model
+*.bin
+
+# Data files (exclude generated outputs, include sample data)
+data/*.csv
+!data/sample_reviews.csv
+data/amazon_reviews/
+data/sentiment140/
+data/output/
+data/results/
+*.tmp
+
+# HuggingFace cache
+.cache/
+transformers_cache/
+huggingface_hub/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Docker
+.dockerignore
+
+# Temporary files
+*.bak
+*.orig
+*.temp
+
+# Local configuration overrides
+.env.local
+config/local.yml

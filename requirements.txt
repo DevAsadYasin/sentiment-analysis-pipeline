@@ -1,0 +1,24 @@
+# Core ML/NLP dependencies
+torch>=2.0.0,<3.0.0
+transformers>=4.30.0,<5.0.0
+vaderSentiment>=3.3.2
+
+# Data processing
+pandas>=2.0.0,<3.0.0
+numpy>=1.24.0,<2.0.0
+
+# Web API
+flask>=2.3.0,<3.0.0
+
+# Monitoring
+prometheus-client>=0.14.0,<1.0.0
+
+# CLI and configuration
+click>=8.0.0,<9.0.0
+
+# Dataset downloading
+kagglehub>=0.2.0
+kaggle>=1.5.16
+
+# System utilities
+psutil>=5.9.0,<6.0.0
